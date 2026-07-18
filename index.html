@@ -1,0 +1,2182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="robots" content="index, follow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>How to Download and Install Edex UI Step by Step Guide</title>
+
+<meta name="description" content="Learn how to download and install Edex UI with this complete step-by-step guide. Discover system requirements, installation steps, customization options, and troubleshooting tips.">
+
+<meta name="keywords" content="how to download edex ui, how to install edex ui, edex ui download, edex ui installation, edex ui terminal emulator">
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="Edex UI Guide">
+
+<style>
+:root{
+    --bg:#070b14;
+    --bg-soft:#0c1220;
+    --card:#101827;
+    --card-light:#142033;
+    --text:#e8f3ff;
+    --muted:#9eafc5;
+    --cyan:#35e5ff;
+    --purple:#9b6cff;
+    --green:#5effb1;
+    --border:rgba(91,221,255,.18);
+    --shadow:0 12px 35px rgba(0,0,0,.28);
+    --radius:18px;
+    --max-width:1200px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:
+    radial-gradient(circle at 10% 10%,rgba(53,229,255,.07),transparent 28%),
+    radial-gradient(circle at 90% 20%,rgba(155,108,255,.08),transparent 30%),
+    var(--bg);
+    color:var(--text);
+    font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;
+    line-height:1.75;
+    overflow-x:hidden;
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+img,
+svg{
+    max-width:100%;
+    display:block;
+}
+
+.container{
+    width:min(100% - 32px,var(--max-width));
+    margin:auto;
+}
+
+/* HEADER */
+
+.site-header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(7,11,20,.88);
+    backdrop-filter:blur(16px);
+    border-bottom:1px solid var(--border);
+}
+
+.navbar{
+    min-height:74px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:1.2rem;
+    font-weight:800;
+    letter-spacing:.5px;
+}
+
+.logo-mark{
+    width:40px;
+    height:40px;
+    border-radius:12px;
+    display:grid;
+    place-items:center;
+    color:#061018;
+    background:linear-gradient(135deg,var(--cyan),var(--purple));
+    box-shadow:0 0 24px rgba(53,229,255,.25);
+    font-weight:900;
+}
+
+.logo span{
+    color:var(--cyan);
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.nav-links a{
+    padding:9px 14px;
+    border-radius:10px;
+    color:var(--muted);
+    font-size:.92rem;
+    transition:.25s ease;
+}
+
+.nav-links a:hover{
+    color:var(--text);
+    background:rgba(53,229,255,.09);
+}
+
+.nav-action{
+    padding:10px 16px!important;
+    color:#071018!important;
+    background:linear-gradient(135deg,var(--cyan),var(--purple));
+    font-weight:800;
+    box-shadow:0 8px 22px rgba(53,229,255,.16);
+}
+
+.nav-action:hover{
+    transform:translateY(-2px);
+    box-shadow:0 12px 28px rgba(155,108,255,.25);
+}
+
+/* HERO */
+
+.hero{
+    padding:70px 0 50px;
+}
+
+.hero-grid{
+    display:grid;
+    grid-template-columns:1.05fr .95fr;
+    gap:42px;
+    align-items:center;
+}
+
+.eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:7px 12px;
+    border:1px solid var(--border);
+    border-radius:999px;
+    color:var(--cyan);
+    background:rgba(53,229,255,.06);
+    font-size:.82rem;
+    font-weight:700;
+    margin-bottom:18px;
+}
+
+.eyebrow::before{
+    content:"";
+    width:7px;
+    height:7px;
+    border-radius:50%;
+    background:var(--green);
+    box-shadow:0 0 12px var(--green);
+}
+
+.hero h1{
+    font-size:clamp(2.2rem,5vw,4.7rem);
+    line-height:1.08;
+    letter-spacing:-2px;
+    margin-bottom:20px;
+}
+
+.hero h1 strong{
+    color:var(--cyan);
+}
+
+.hero-description{
+    max-width:680px;
+    color:var(--muted);
+    font-size:1.08rem;
+    margin-bottom:26px;
+}
+
+.hero-actions{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:9px;
+    min-height:48px;
+    padding:12px 20px;
+    border-radius:12px;
+    font-weight:800;
+    transition:.28s ease;
+    cursor:pointer;
+}
+
+.btn-primary{
+    color:#061018;
+    background:linear-gradient(135deg,var(--cyan),var(--purple));
+    box-shadow:0 10px 28px rgba(53,229,255,.18);
+}
+
+.btn-primary:hover{
+    transform:translateY(-3px);
+    box-shadow:0 15px 35px rgba(155,108,255,.28);
+}
+
+.btn-secondary{
+    border:1px solid var(--border);
+    color:var(--text);
+    background:rgba(255,255,255,.03);
+}
+
+.btn-secondary:hover{
+    border-color:var(--cyan);
+    color:var(--cyan);
+    transform:translateY(-3px);
+}
+
+.hero-note{
+    color:var(--muted);
+    font-size:.88rem;
+}
+
+/* HERO VISUAL */
+
+.hero-visual{
+    position:relative;
+    min-height:430px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.visual-orbit{
+    position:absolute;
+    width:340px;
+    height:340px;
+    border:1px solid rgba(53,229,255,.14);
+    border-radius:50%;
+    animation:spin 18s linear infinite;
+}
+
+.visual-orbit::before,
+.visual-orbit::after{
+    content:"";
+    position:absolute;
+    width:10px;
+    height:10px;
+    border-radius:50%;
+    background:var(--cyan);
+    box-shadow:0 0 20px var(--cyan);
+}
+
+.visual-orbit::before{
+    top:18px;
+    left:50%;
+}
+
+.visual-orbit::after{
+    right:18px;
+    bottom:50%;
+    background:var(--purple);
+    box-shadow:0 0 20px var(--purple);
+}
+
+@keyframes spin{
+    from{transform:rotate(0deg)}
+    to{transform:rotate(360deg)}
+}
+
+.terminal-card{
+    position:relative;
+    width:min(100%,470px);
+    overflow:hidden;
+    border:1px solid var(--border);
+    border-radius:20px;
+    background:linear-gradient(145deg,#101b2d,#080d18);
+    box-shadow:var(--shadow),0 0 45px rgba(53,229,255,.08);
+    z-index:2;
+}
+
+.terminal-top{
+    display:flex;
+    align-items:center;
+    gap:7px;
+    padding:13px 16px;
+    border-bottom:1px solid var(--border);
+    background:rgba(255,255,255,.025);
+}
+
+.terminal-dot{
+    width:9px;
+    height:9px;
+    border-radius:50%;
+    background:var(--cyan);
+    box-shadow:0 0 10px rgba(53,229,255,.5);
+}
+
+.terminal-dot:nth-child(2){
+    background:var(--purple);
+}
+
+.terminal-dot:nth-child(3){
+    background:var(--green);
+}
+
+.terminal-title{
+    margin-left:auto;
+    color:var(--muted);
+    font-size:.75rem;
+}
+
+.terminal-body{
+    padding:24px;
+}
+
+.code-line{
+    display:flex;
+    gap:12px;
+    margin:7px 0;
+    font-family:Consolas,monospace;
+    font-size:.88rem;
+}
+
+.prompt{
+    color:var(--cyan);
+}
+
+.command{
+    color:#dcecff;
+}
+
+.comment{
+    color:#7890a9;
+}
+
+.system-bars{
+    margin-top:24px;
+    display:grid;
+    gap:13px;
+}
+
+.system-row{
+    display:grid;
+    grid-template-columns:70px 1fr 42px;
+    gap:10px;
+    align-items:center;
+    color:var(--muted);
+    font-size:.75rem;
+}
+
+.bar{
+    height:7px;
+    border-radius:999px;
+    background:#1c293b;
+    overflow:hidden;
+}
+
+.bar span{
+    display:block;
+    height:100%;
+    border-radius:inherit;
+    background:linear-gradient(90deg,var(--cyan),var(--purple));
+}
+
+.system-row:nth-child(1) .bar span{
+    width:72%;
+}
+
+.system-row:nth-child(2) .bar span{
+    width:48%;
+}
+
+.system-row:nth-child(3) .bar span{
+    width:84%;
+}
+
+/* PAGE LAYOUT */
+
+.page-layout{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) 300px;
+    gap:28px;
+    align-items:start;
+}
+
+.article-content{
+    min-width:0;
+}
+
+.content-section{
+    margin-bottom:28px;
+    padding:30px;
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    background:linear-gradient(145deg,rgba(16,24,39,.94),rgba(9,14,24,.94));
+    box-shadow:var(--shadow);
+}
+
+.content-section:hover{
+    border-color:rgba(53,229,255,.3);
+}
+
+.content-section h2{
+    color:var(--text);
+    font-size:clamp(1.55rem,3vw,2.15rem);
+    line-height:1.25;
+    margin-bottom:16px;
+}
+
+.content-section h3{
+    color:var(--cyan);
+    font-size:1.25rem;
+    margin:24px 0 10px;
+}
+
+.content-section p{
+    color:var(--muted);
+    margin-bottom:15px;
+}
+
+.content-section ul{
+    padding-left:22px;
+    color:var(--muted);
+}
+
+.content-section li{
+    margin:7px 0;
+}
+
+.highlight{
+    color:var(--cyan);
+    font-weight:700;
+}
+
+/* TAKEAWAYS */
+
+.takeaways{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
+    margin-top:22px;
+}
+
+.takeaway{
+    padding:17px;
+    border:1px solid var(--border);
+    border-radius:14px;
+    background:rgba(255,255,255,.025);
+    transition:.25s ease;
+}
+
+.takeaway:hover{
+    transform:translateY(-3px);
+    border-color:var(--cyan);
+    box-shadow:0 10px 25px rgba(53,229,255,.08);
+}
+
+.takeaway strong{
+    display:block;
+    color:var(--cyan);
+    margin-bottom:5px;
+}
+
+.takeaway span{
+    color:var(--muted);
+    font-size:.92rem;
+}
+
+/* CONTENT VISUAL */
+
+.content-visual{
+    margin:24px 0;
+    padding:18px;
+    border:1px solid var(--border);
+    border-radius:16px;
+    background:
+    linear-gradient(135deg,rgba(53,229,255,.06),rgba(155,108,255,.06)),
+    #0a111d;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    position:sticky;
+    top:96px;
+}
+
+.sidebar-card{
+    padding:22px;
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    background:linear-gradient(145deg,#101827,#0b111d);
+    box-shadow:var(--shadow);
+    margin-bottom:18px;
+}
+
+.sidebar-card h3{
+    color:var(--cyan);
+    margin-bottom:13px;
+    font-size:1.05rem;
+}
+
+.sidebar-nav{
+    display:grid;
+    gap:7px;
+}
+
+.sidebar-nav a{
+    padding:10px 12px;
+    border-radius:9px;
+    color:var(--muted);
+    font-size:.9rem;
+    transition:.25s ease;
+}
+
+.sidebar-nav a:hover{
+    color:var(--text);
+    background:rgba(53,229,255,.08);
+    padding-left:17px;
+}
+
+.sidebar-info{
+    color:var(--muted);
+    font-size:.9rem;
+}
+
+/* TABLE */
+
+.spec-table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    overflow:hidden;
+    border:1px solid var(--border);
+    border-radius:12px;
+}
+
+.spec-table th,
+.spec-table td{
+    padding:13px 14px;
+    text-align:left;
+    border-bottom:1px solid var(--border);
+}
+
+.spec-table th{
+    color:var(--cyan);
+    background:rgba(53,229,255,.06);
+    font-size:.9rem;
+}
+
+.spec-table td{
+    color:var(--muted);
+    font-size:.9rem;
+}
+
+.spec-table tr:last-child td{
+    border-bottom:0;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+    .hero-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero-visual{
+        min-height:360px;
+    }
+
+    .page-layout{
+        grid-template-columns:1fr;
+    }
+
+    .sidebar{
+        position:static;
+    }
+}
+
+@media(max-width:680px){
+    .container{
+        width:min(100% - 22px,var(--max-width));
+    }
+
+    .navbar{
+        min-height:66px;
+    }
+
+    .nav-links{
+        gap:2px;
+    }
+
+    .nav-links a{
+        padding:8px 8px;
+        font-size:.78rem;
+    }
+
+    .nav-links a:not(.nav-action){
+        display:none;
+    }
+
+    .nav-action{
+        padding:9px 11px!important;
+        font-size:.78rem;
+    }
+
+    .hero{
+        padding:45px 0 32px;
+    }
+
+    .hero h1{
+        font-size:2.25rem;
+        letter-spacing:-1px;
+    }
+
+    .hero-description{
+        font-size:.98rem;
+    }
+
+    .visual-orbit{
+        width:270px;
+        height:270px;
+    }
+
+    .terminal-card{
+        width:100%;
+    }
+
+    .content-section{
+        padding:21px;
+        border-radius:15px;
+    }
+
+    .takeaways{
+        grid-template-columns:1fr;
+    }
+
+    .spec-table{
+        display:block;
+        overflow-x:auto;
+        white-space:nowrap;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header" id="top">
+    <div class="container navbar">
+
+        <a href="#top" class="logo">
+            <span class="logo-mark">E</span>
+            <span>eDEX<span>Guide</span></span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main Navigation">
+            <a href="#overview">Overview</a>
+            <a href="#requirements">Requirements</a>
+            <a href="#installation">Installation</a>
+            <a href="#faq">FAQ</a>
+
+            <!-- External Link 1 of 2 -->
+            <a class="nav-action" href="https://edexui.com/" target="_blank" rel="noopener noreferrer">
+                Download
+            </a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+<section class="hero">
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                Complete Installation Guide
+            </div>
+
+            <h1>
+                How to Download and Install
+                <strong>Edex UI</strong>
+            </h1>
+
+            <p class="hero-description">
+                Do you dream of turning your computer screen into a high-tech command center straight from a science fiction movie? Learn how to download and install edex ui with this complete step-by-step guide.
+            </p>
+
+            <div class="hero-actions">
+
+                <!-- External Link 2 of 2 -->
+                <a class="btn btn-primary" href="https://edexui.com/" target="_blank" rel="noopener noreferrer">
+                    Download Now
+                    <span>↗</span>
+                </a>
+
+                <a class="btn btn-secondary" href="#overview">
+                    Explore Guide
+                    <span>↓</span>
+                </a>
+
+            </div>
+
+            <p class="hero-note">
+                A practical guide for Windows, macOS, and Linux users.
+            </p>
+
+        </div>
+
+        <div class="hero-visual" aria-label="Futuristic terminal interface illustration">
+
+            <div class="visual-orbit"></div>
+
+            <div class="terminal-card">
+
+                <div class="terminal-top">
+                    <span class="terminal-dot"></span>
+                    <span class="terminal-dot"></span>
+                    <span class="terminal-dot"></span>
+                    <span class="terminal-title">SYSTEM MONITOR</span>
+                </div>
+
+                <div class="terminal-body">
+
+                    <div class="code-line">
+                        <span class="prompt">user@system:~$</span>
+                        <span class="command">edex-ui --launch</span>
+                    </div>
+
+                    <div class="code-line">
+                        <span class="prompt">></span>
+                        <span class="comment">Initializing futuristic interface...</span>
+                    </div>
+
+                    <div class="code-line">
+                        <span class="prompt">></span>
+                        <span class="comment">System monitoring active</span>
+                    </div>
+
+                    <div class="system-bars">
+
+                        <div class="system-row">
+                            <span>CPU</span>
+                            <div class="bar"><span></span></div>
+                            <span>72%</span>
+                        </div>
+
+                        <div class="system-row">
+                            <span>RAM</span>
+                            <div class="bar"><span></span></div>
+                            <span>48%</span>
+                        </div>
+
+                        <div class="system-row">
+                            <span>NET</span>
+                            <div class="bar"><span></span></div>
+                            <span>84%</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<div class="container page-layout">
+
+<article class="article-content">
+
+<section class="content-section" id="overview">
+
+    <h2>How to Download and Install Edex UI Step by Step Guide</h2>
+
+    <p>
+        Do you dream of turning your computer screen into a high-tech command center straight from a science fiction movie? Many tech enthusiasts in Turkey are looking for ways to customize their workspace with a futuristic terminal emulator. Learning how to download and install edex ui is the perfect starting point for this transformation.
+    </p>
+
+    <p>
+        Even though the project is currently archived, you can still set it up on your local machine with ease. This guide provides a clear path for your setup, ensuring you avoid common pitfalls during the process. By following these steps, you will successfully deploy eDEX-UI and enjoy a sleek, immersive interface for your daily tasks.
+    </p>
+
+    <div class="takeaways">
+
+        <div class="takeaway">
+            <strong>01</strong>
+            <span>Understand the requirements for setting up eDEX-UI on your local system.</span>
+        </div>
+
+        <div class="takeaway">
+            <strong>02</strong>
+            <span>Navigate the archived repository safely to retrieve necessary files.</span>
+        </div>
+
+        <div class="takeaway">
+            <strong>03</strong>
+            <span>Follow a structured approach tailored for users in Turkey.</span>
+        </div>
+
+        <div class="takeaway">
+            <strong>04</strong>
+            <span>Configure your terminal settings for a personalized sci-fi aesthetic.</span>
+        </div>
+
+        <div class="takeaway">
+            <strong>05</strong>
+            <span>Troubleshoot common issues that arise during the deployment phase.</span>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="content-section" id="requirements">
+
+    <h2>Understanding Edex UI and System Requirements</h2>
+
+    <p>
+        Many users are drawn to this terminal because of its striking visual design inspired by science fiction. If you have ever wanted your computer to look like a high-tech command center from TRON Legacy, this tool is designed for you.
+    </p>
+
+    <p>
+        Understanding what is edex ui involves recognizing that it is more than just a standard command-line interface. It functions as a full-screen, cross-platform terminal emulator that doubles as a real-time system monitor.
+    </p>
+
+    <h3>What is Edex UI?</h3>
+
+    <p>
+        At its core, the software provides an immersive experience by visualizing your system processes and network activity. While the project is currently archived, it remains a highly functional and stable tool for developers and enthusiasts who want a unique aesthetic.
+    </p>
+
+    <p>
+        Using <a class="highlight" href="https://edexui.com/" target="_blank" rel="noopener noreferrer">edux ui</a> allows you to manage your files and run commands while enjoying a futuristic interface. It bridges the gap between raw terminal power and modern, interactive visual design.
+    </p>
+
+    <div class="content-visual">
+
+        <svg viewBox="0 0 900 320" role="img" aria-label="Futuristic system monitoring dashboard illustration">
+
+            <rect width="900" height="320" rx="18" fill="#0b1320"/>
+
+            <rect x="28" y="28" width="844" height="264" rx="14" fill="#101c2d" stroke="#35e5ff" stroke-opacity=".25"/>
+
+            <text x="55" y="70" fill="#35e5ff" font-size="18" font-family="Arial">
+                SYSTEM OVERVIEW
+            </text>
+
+            <text x="55" y="110" fill="#9eafc5" font-size="14" font-family="Arial">
+                PROCESS ACTIVITY
+            </text>
+
+            <polyline
+                points="55,220 130,175 205,195 280,135 355,160 430,100 505,145 580,88 655,120 730,72 845,110"
+                fill="none"
+                stroke="#35e5ff"
+                stroke-width="4"
+            />
+
+            <line x1="55" y1="230" x2="845" y2="230" stroke="#27394d"/>
+
+            <rect x="55" y="250" width="160" height="8" rx="4" fill="#35e5ff" opacity=".8"/>
+            <rect x="240" y="250" width="210" height="8" rx="4" fill="#9b6cff" opacity=".8"/>
+            <rect x="475" y="250" width="120" height="8" rx="4" fill="#5effb1" opacity=".8"/>
+
+        </svg>
+
+    </div>
+
+    <h3>Hardware and Software Prerequisites</h3>
+
+    <p>
+        Because the application is built on the Electron framework, it requires a bit more power than a traditional, lightweight terminal. You should ensure your machine meets the following criteria to maintain a smooth experience.
+    </p>
+
+    <p>
+        A 64-bit operating system is mandatory for the best performance. Having sufficient RAM is crucial to prevent lag when the system monitor animations are active.
+    </p>
+
+    <table class="spec-table">
+        <thead>
+            <tr>
+                <th>Component</th>
+                <th>Minimum Requirement</th>
+                <th>Recommended</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Operating System</td>
+                <td>64-bit Windows, macOS, or Linux</td>
+                <td>Latest stable release</td>
+            </tr>
+
+            <tr>
+                <td>Memory (RAM)</td>
+                <td>4 GB</td>
+                <td>8 GB or higher</td>
+            </tr>
+
+            <tr>
+                <td>Processor</td>
+                <td>Dual-core 2.0 GHz</td>
+                <td>Quad-core 3.0 GHz</td>
+            </tr>
+
+            <tr>
+                <td>Disk Space</td>
+                <td>500 MB free space</td>
+                <td>1 GB for cache</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p>
+        By verifying these specifications, you can confidently set up edux ui on your workstation. Preparing your environment now will save you time during the installation process.
+    </p>
+
+</section>
+
+<section class="content-section" id="installation">
+
+    <h2>How to Download and Install Edex UI</h2>
+
+    <p>
+        Want to change your command-line look? First, you need the right software. Learning how to download edex ui is key to a modern terminal look. Follow these steps for a smooth setup.
+    </p>
+
+    <h3>Locating the Official Repository</h3>
+
+    <p>
+        The best place for this software is the official GitHub repository. Go to the releases page for the latest version. Make sure you're on the real project page to avoid bad files.
+    </p>
+
+    <h3>Downloading the Correct Version for Your Operating System</h3>
+
+    <p>
+        On the releases page, you'll see files for different platforms. Pick the one that fits your system, like Windows, macOS, or Linux. Choosing the right file helps avoid setup problems.
+    </p>
+
+    <p>
+        Remember, public release binaries might not be signed. This could trigger a security warning. But, if you're sure it's from the official repository, you can ignore it.
+    </p>
+
+    <h3>Executing the Installation Process</h3>
+
+    <p>
+        To install edux ui, it's not just a matter of running a file. On Linux, you might need to change file permissions. Use the command <code>chmod +x</code> followed by the filename.
+    </p>
+
+    <p>
+        After setting permissions, you can start the app from your file manager or terminal. These steps ensure the software is ready for its first use. Once done, you can start customizing your new interface.
+    </p>
+
+</section><section class="content-section" id="configuration">
+
+    <h2>Configuring and Running Your New Terminal Interface</h2>
+
+    <p>
+        After installation, you're ready to explore this terminal emulator's unique world. It offers a visual and interactive experience unlike standard command-line tools.
+    </p>
+
+    <h3>Launching the Application for the First Time</h3>
+
+    <p>
+        First, find the app icon in your system menu or open it from the terminal. Knowing how to run edex ui right ensures everything starts without problems. When you first open it, you'll see a sci-fi look with real-time system monitoring widgets.
+    </p>
+
+    <p>
+        Look at the dashboard, showing CPU, memory, and network usage. To run edex ui well, keep the window open for smooth animations. This is a great time to get used to the layout.
+    </p>
+
+    <div class="content-visual">
+
+        <svg viewBox="0 0 900 360" role="img" aria-label="Futuristic eDEX UI interface illustration">
+
+            <rect width="900" height="360" rx="18" fill="#080e19"/>
+
+            <rect x="24" y="24" width="852" height="312" rx="16" fill="#0e1929" stroke="#9b6cff" stroke-opacity=".35"/>
+
+            <rect x="48" y="52" width="235" height="250" rx="12" fill="#111f32"/>
+
+            <text x="70" y="88" fill="#35e5ff" font-size="17" font-family="Arial">
+                SYSTEM STATUS
+            </text>
+
+            <circle cx="110" cy="145" r="42" fill="none" stroke="#27394d" stroke-width="12"/>
+            <circle cx="110" cy="145" r="42" fill="none" stroke="#35e5ff" stroke-width="12" stroke-dasharray="190 264" transform="rotate(-90 110 145)"/>
+
+            <text x="91" y="152" fill="#e8f3ff" font-size="18" font-family="Arial">
+                72%
+            </text>
+
+            <text x="75" y="218" fill="#9eafc5" font-size="13" font-family="Arial">
+                CPU LOAD
+            </text>
+
+            <rect x="75" y="240" width="170" height="7" rx="4" fill="#25364a"/>
+            <rect x="75" y="240" width="120" height="7" rx="4" fill="#9b6cff"/>
+
+            <rect x="310" y="52" width="530" height="250" rx="12" fill="#0a111d"/>
+
+            <text x="340" y="88" fill="#35e5ff" font-size="17" font-family="Arial">
+                TERMINAL ACTIVITY
+            </text>
+
+            <text x="340" y="130" fill="#5effb1" font-size="14" font-family="monospace">
+                &gt; system initialized
+            </text>
+
+            <text x="340" y="160" fill="#9eafc5" font-size="14" font-family="monospace">
+                &gt; monitoring processes...
+            </text>
+
+            <text x="340" y="190" fill="#9eafc5" font-size="14" font-family="monospace">
+                &gt; network connection stable
+            </text>
+
+            <polyline
+                points="340,255 390,225 440,245 490,190 540,215 590,160 640,185 690,130 740,155 805,105"
+                fill="none"
+                stroke="#35e5ff"
+                stroke-width="3"
+            />
+
+        </svg>
+
+    </div>
+
+    <h3>Customizing Themes and Keybindings</h3>
+
+    <p>
+        This platform loves personalization. You can change the look with themes, keyboard layouts, and CSS. Learning how to use edex ui means tweaking these settings to fit your workflow.
+    </p>
+
+    <p>
+        Customize key commands to speed up your tasks. Here's a table of main customization areas:
+    </p>
+
+    <table class="spec-table">
+
+        <thead>
+            <tr>
+                <th>Feature</th>
+                <th>Customization Type</th>
+                <th>Benefit</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>Visual Themes</td>
+                <td>Color Palettes</td>
+                <td>Reduces eye strain</td>
+            </tr>
+
+            <tr>
+                <td>Keybindings</td>
+                <td>Shortcut Mapping</td>
+                <td>Increases productivity</td>
+            </tr>
+
+            <tr>
+                <td>CSS Injections</td>
+                <td>Layout Styling</td>
+                <td>Unique aesthetic</td>
+            </tr>
+
+            <tr>
+                <td>Widgets</td>
+                <td>System Monitoring</td>
+                <td>Better data visibility</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+    <p>
+        Try different settings to make edex ui your own. Feel free to change CSS for a truly unique look.
+    </p>
+
+</section>
+
+
+<section class="content-section" id="troubleshooting">
+
+    <h2>Troubleshooting Common Startup Issues</h2>
+
+    <p>
+        Occasionally, you might hit a snag when starting the app. A black screen or slow performance? Check your graphics drivers first. Make sure your hardware meets the minimum requirements for a smooth experience.
+    </p>
+
+    <p>
+        If it won't load, try restarting or clearing cache files. Most issues come from conflicting terminal instances. Keep your system updated for the best performance.
+    </p>
+
+    <div class="issue-grid">
+
+        <div class="issue-card">
+
+            <div class="issue-icon">01</div>
+
+            <div>
+                <h3>Black Screen</h3>
+
+                <p>
+                    A black screen may be related to graphics processing or outdated GPU drivers. Check your graphics drivers and try launching the application again.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="issue-card">
+
+            <div class="issue-icon">02</div>
+
+            <div>
+                <h3>Slow Performance</h3>
+
+                <p>
+                    If the interface feels slow, close unnecessary applications and make sure your system has enough RAM and processing power for the animated interface.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="issue-card">
+
+            <div class="issue-icon">03</div>
+
+            <div>
+                <h3>Application Won't Load</h3>
+
+                <p>
+                    Restart the application and clear cache files if necessary. Conflicting terminal instances can sometimes affect startup behavior.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="content-section" id="workflow">
+
+    <h2>Making the Most of Your Futuristic Terminal</h2>
+
+    <p>
+        Once the application is running correctly, you can gradually customize the interface according to your personal workflow. The goal is not only to create an attractive desktop environment but also to make terminal-based tasks more engaging and easier to monitor.
+    </p>
+
+    <p>
+        Developers can use the interface for common command-line activities while keeping an eye on important system information. CPU activity, memory usage, and network status can be monitored from the same visual workspace.
+    </p>
+
+    <div class="workflow-grid">
+
+        <div class="workflow-card">
+            <span class="workflow-number">01</span>
+            <h3>Monitor</h3>
+            <p>
+                Keep track of CPU, memory, and network activity through the integrated system monitoring interface.
+            </p>
+        </div>
+
+        <div class="workflow-card">
+            <span class="workflow-number">02</span>
+            <h3>Customize</h3>
+            <p>
+                Adjust themes, colors, keybindings, and visual settings to create a workspace that matches your style.
+            </p>
+        </div>
+
+        <div class="workflow-card">
+            <span class="workflow-number">03</span>
+            <h3>Develop</h3>
+            <p>
+                Use familiar development commands and tools inside a visually immersive terminal environment.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="content-section" id="security">
+
+    <h2>Important Considerations Before Using Edex UI</h2>
+
+    <p>
+        Since the original project is archived, users should be careful when downloading installation files. Always verify that software comes from a trusted and authentic source before running it on your computer.
+    </p>
+
+    <p>
+        It is also important to remember that an archived project may not receive regular security updates or compatibility improvements. Users should consider their own operating system, hardware, and security requirements before making it part of their daily workflow.
+    </p>
+
+    <div class="notice-box">
+
+        <div class="notice-symbol">!</div>
+
+        <div>
+            <strong>Keep Your System Updated</strong>
+
+            <p>
+                Updated operating system components, graphics drivers, and security tools can help provide a smoother and safer experience when using desktop applications.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<style>
+
+.issue-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:14px;
+    margin-top:24px;
+}
+
+.issue-card{
+    display:flex;
+    gap:14px;
+    padding:18px;
+    border:1px solid var(--border);
+    border-radius:14px;
+    background:rgba(255,255,255,.025);
+    transition:.28s ease;
+}
+
+.issue-card:hover{
+    transform:translateY(-4px);
+    border-color:var(--cyan);
+    box-shadow:0 12px 28px rgba(53,229,255,.08);
+}
+
+.issue-icon{
+    flex:0 0 38px;
+    height:38px;
+    display:grid;
+    place-items:center;
+    border-radius:10px;
+    color:#071018;
+    background:linear-gradient(135deg,var(--cyan),var(--purple));
+    font-size:.75rem;
+    font-weight:900;
+}
+
+.issue-card h3{
+    margin:0 0 7px;
+    font-size:1rem;
+}
+
+.issue-card p{
+    margin:0;
+    font-size:.88rem;
+}
+
+.workflow-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:14px;
+    margin-top:24px;
+}
+
+.workflow-card{
+    padding:22px;
+    border:1px solid var(--border);
+    border-radius:15px;
+    background:
+    linear-gradient(145deg,rgba(53,229,255,.06),rgba(155,108,255,.04)),
+    rgba(255,255,255,.02);
+    transition:.28s ease;
+}
+
+.workflow-card:hover{
+    transform:translateY(-5px);
+    border-color:rgba(155,108,255,.5);
+    box-shadow:0 15px 32px rgba(155,108,255,.1);
+}
+
+.workflow-number{
+    display:inline-block;
+    margin-bottom:12px;
+    color:var(--cyan);
+    font-size:.78rem;
+    font-weight:900;
+    letter-spacing:1px;
+}
+
+.workflow-card h3{
+    margin:0 0 8px;
+}
+
+.workflow-card p{
+    margin:0;
+    font-size:.9rem;
+}
+
+.notice-box{
+    display:flex;
+    gap:15px;
+    align-items:flex-start;
+    margin-top:22px;
+    padding:18px;
+    border:1px solid rgba(255,196,91,.25);
+    border-radius:14px;
+    background:rgba(255,196,91,.05);
+}
+
+.notice-symbol{
+    width:34px;
+    height:34px;
+    flex:0 0 34px;
+    display:grid;
+    place-items:center;
+    border-radius:50%;
+    color:#0b111d;
+    background:#ffc45b;
+    font-weight:900;
+}
+
+.notice-box strong{
+    color:#ffc45b;
+}
+
+.notice-box p{
+    margin:5px 0 0;
+}
+
+@media(max-width:900px){
+
+    .issue-grid,
+    .workflow-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+}
+
+@media(max-width:600px){
+
+    .issue-grid,
+    .workflow-grid{
+        grid-template-columns:1fr;
+    }
+
+    .issue-card{
+        padding:16px;
+    }
+
+}
+
+</style><section class="content-section" id="conclusion">
+
+    <h2>Conclusion</h2>
+
+    <p>
+        Setting up this sci-fi terminal emulator adds a cool look to your daily tasks. Now, you have a powerful tool that changes how you use the command line.
+    </p>
+
+    <p>
+        The Edex UI project is loved by developers and tech fans for its beauty. Even without updates, it's a solid tool for managing your system.
+    </p>
+
+    <p>
+        You've set up this futuristic look on your desktop. Try out different themes and keybindings to make it your own.
+    </p>
+
+    <p>
+        Share your setup with others to inspire them. Your feedback keeps the spirit of open-source projects alive. Enjoy your new, high-tech terminal interface as you work with files and code.
+    </p>
+
+    <div class="conclusion-panel">
+
+        <div class="conclusion-glow"></div>
+
+        <div class="conclusion-content">
+
+            <span class="conclusion-label">
+                SYSTEM READY
+            </span>
+
+            <h3>
+                Your futuristic terminal experience starts here.
+            </h3>
+
+            <p>
+                Explore the interface, configure your workspace, and create a terminal environment that feels uniquely yours.
+            </p>
+
+            <a class="btn btn-primary" href="#top">
+                Back to Top
+                <span>↑</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="content-section" id="faq">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-list">
+
+        <details class="faq-item">
+
+            <summary>
+                What is edex ui and where did it originate?
+                <span>+</span>
+            </summary>
+
+            <p>
+                eDex-UI is a full-screen terminal emulator inspired by TRON Legacy. It was created by Gabriel Saillard. This project uses the Electron framework to offer a sci-fi look while being useful for daily tasks.
+            </p>
+
+        </details>
+
+
+        <details class="faq-item">
+
+            <summary>
+                How to download edex ui for my specific operating system?
+                <span>+</span>
+            </summary>
+
+            <p>
+                Visit the official GitHub releases page to download edex ui. You'll find versions for Windows, macOS, and Linux. Choose the right version for your system to start the download. Make sure to use the official repository to avoid problems.
+            </p>
+
+        </details>
+
+
+        <details class="faq-item">
+
+            <summary>
+                What are the minimum system requirements to run this software?
+                <span>+</span>
+            </summary>
+
+            <p>
+                eDex-UI needs a 64-bit system and at least 2GB of RAM. A dedicated graphics card is also recommended. This ensures smooth animations and system monitoring.
+            </p>
+
+        </details>
+
+
+        <details class="faq-item">
+
+            <summary>
+                How to install edux ui on a Linux distribution?
+                <span>+</span>
+            </summary>
+
+            <p>
+                To install edux ui on Linux, download the AppImage first. Then, make the file executable. You can do this by right-clicking or using chmod +x. After that, you can run the file to start the interface.
+            </p>
+
+        </details>
+
+
+        <details class="faq-item">
+
+            <summary>
+                How to run edex ui if I encounter a black screen on startup?
+                <span>+</span>
+            </summary>
+
+            <p>
+                A black screen might mean GPU issues. Try launching with --disable-gpu from the command line. Also, keep your NVIDIA or AMD drivers updated to fix graphics problems.
+            </p>
+
+        </details>
+
+
+        <details class="faq-item">
+
+            <summary>
+                How to use edex ui to customize themes and system sounds?
+                <span>+</span>
+            </summary>
+
+            <p>
+                To customize edex ui, find the settings.json file in the filesystem. Here, you can change themes, keyboard layouts, and sound effects. You can also use custom CSS to personalize the look.
+            </p>
+
+        </details>
+
+
+        <details class="faq-item">
+
+            <summary>
+                Is edex ui still being actively updated?
+                <span>+</span>
+            </summary>
+
+            <p>
+                The original project is archived, but the community keeps it alive. Forks and existing releases work well on Windows 10, Windows 11, and Linux.
+            </p>
+
+        </details>
+
+
+        <details class="faq-item">
+
+            <summary>
+                Can I use this as my primary terminal for development?
+                <span>+</span>
+            </summary>
+
+            <p>
+                Yes, you can. It's visually heavy but works as a real terminal. You can run Node.js, Python, or Git commands. By installing and configuring it, you can make coding sessions futuristic.
+            </p>
+
+        </details>
+
+    </div>
+
+</section>
+
+
+<section class="content-section" id="quick-summary">
+
+    <h2>Quick Installation Summary</h2>
+
+    <div class="summary-grid">
+
+        <div class="summary-card">
+            <span>01</span>
+            <strong>Check Requirements</strong>
+            <p>Confirm that your computer has a compatible 64-bit operating system and enough available resources.</p>
+        </div>
+
+        <div class="summary-card">
+            <span>02</span>
+            <strong>Get the Software</strong>
+            <p>Locate the correct release version for your operating system and download the appropriate package.</p>
+        </div>
+
+        <div class="summary-card">
+            <span>03</span>
+            <strong>Install and Launch</strong>
+            <p>Complete the installation process and launch the futuristic terminal interface on your computer.</p>
+        </div>
+
+        <div class="summary-card">
+            <span>04</span>
+            <strong>Customize Your Setup</strong>
+            <p>Adjust themes, keybindings, CSS, widgets, and other settings to match your preferred workflow.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+</article>
+
+
+<aside class="sidebar">
+
+    <div class="sidebar-card">
+
+        <h3>Guide Navigation</h3>
+
+        <nav class="sidebar-nav" aria-label="Article Navigation">
+
+            <a href="#overview">
+                Overview
+            </a>
+
+            <a href="#requirements">
+                System Requirements
+            </a>
+
+            <a href="#installation">
+                Installation Guide
+            </a>
+
+            <a href="#configuration">
+                Configuration
+            </a>
+
+            <a href="#troubleshooting">
+                Troubleshooting
+            </a>
+
+            <a href="#workflow">
+                Terminal Workflow
+            </a>
+
+            <a href="#security">
+                Important Considerations
+            </a>
+
+            <a href="#conclusion">
+                Conclusion
+            </a>
+
+            <a href="#faq">
+                FAQs
+            </a>
+
+        </nav>
+
+    </div>
+
+
+    <div class="sidebar-card">
+
+        <h3>Quick Facts</h3>
+
+        <div class="fact-list">
+
+            <div class="fact-item">
+                <span>Platform</span>
+                <strong>Windows / macOS / Linux</strong>
+            </div>
+
+            <div class="fact-item">
+                <span>Interface</span>
+                <strong>Full-Screen Terminal</strong>
+            </div>
+
+            <div class="fact-item">
+                <span>Framework</span>
+                <strong>Electron</strong>
+            </div>
+
+            <div class="fact-item">
+                <span>Style</span>
+                <strong>Sci-Fi Dashboard</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="sidebar-card sidebar-highlight">
+
+        <div class="mini-orb"></div>
+
+        <h3>Ready to Explore?</h3>
+
+        <p>
+            Use this guide to understand the installation process and create a more immersive terminal workspace.
+        </p>
+
+        <a href="#conclusion" class="sidebar-button">
+            Finish Guide
+            <span>→</span>
+        </a>
+
+    </div>
+
+</aside>
+
+</div>
+
+</main>
+
+
+<footer class="site-footer">
+
+    <div class="container footer-grid">
+
+        <div class="footer-brand">
+
+            <a href="#top" class="logo">
+
+                <span class="logo-mark">E</span>
+
+                <span>
+                    eDEX<span>Guide</span>
+                </span>
+
+            </a>
+
+            <p>
+                A modern step-by-step guide for understanding, installing, configuring, and using a futuristic terminal interface.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Explore</h3>
+
+            <a href="#overview">
+                Overview
+            </a>
+
+            <a href="#installation">
+                Installation
+            </a>
+
+            <a href="#configuration">
+                Configuration
+            </a>
+
+            <a href="#faq">
+                FAQ
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Guide</h3>
+
+            <a href="#requirements">
+                Requirements
+            </a>
+
+            <a href="#troubleshooting">
+                Troubleshooting
+            </a>
+
+            <a href="#workflow">
+                Workflow
+            </a>
+
+            <a href="#conclusion">
+                Conclusion
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Navigate</h3>
+
+            <a href="#top">
+                Back to Top ↑
+            </a>
+
+            <a href="#overview">
+                Start Reading
+            </a>
+
+            <a href="#quick-summary">
+                Quick Summary
+            </a>
+
+            <a href="#faq">
+                Read FAQs
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="container footer-bottom">
+
+        <p>
+            © 2026 eDEX Guide. All rights reserved.
+        </p>
+
+        <a href="#top">
+            Return to Top ↑
+        </a>
+
+    </div>
+
+</footer>
+
+
+<style>
+
+/* CONCLUSION */
+
+.conclusion-panel{
+    position:relative;
+    overflow:hidden;
+    margin-top:25px;
+    padding:30px;
+    border:1px solid rgba(53,229,255,.25);
+    border-radius:18px;
+    background:
+    linear-gradient(135deg,rgba(53,229,255,.08),rgba(155,108,255,.09)),
+    #0b1320;
+}
+
+.conclusion-glow{
+    position:absolute;
+    width:220px;
+    height:220px;
+    top:-120px;
+    right:-80px;
+    border-radius:50%;
+    background:rgba(53,229,255,.16);
+    filter:blur(45px);
+}
+
+.conclusion-content{
+    position:relative;
+    z-index:1;
+}
+
+.conclusion-label{
+    display:inline-block;
+    margin-bottom:12px;
+    color:var(--green);
+    font-size:.75rem;
+    font-weight:900;
+    letter-spacing:1.5px;
+}
+
+.conclusion-content h3{
+    margin:0 0 10px;
+    color:var(--text);
+    font-size:1.5rem;
+}
+
+.conclusion-content p{
+    max-width:650px;
+}
+
+
+/* FAQ */
+
+.faq-list{
+    display:grid;
+    gap:10px;
+    margin-top:22px;
+}
+
+.faq-item{
+    overflow:hidden;
+    border:1px solid var(--border);
+    border-radius:13px;
+    background:rgba(255,255,255,.025);
+    transition:.25s ease;
+}
+
+.faq-item:hover{
+    border-color:rgba(53,229,255,.35);
+}
+
+.faq-item summary{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    padding:17px 18px;
+    color:var(--text);
+    font-weight:700;
+    cursor:pointer;
+    list-style:none;
+}
+
+.faq-item summary::-webkit-details-marker{
+    display:none;
+}
+
+.faq-item summary span{
+    display:grid;
+    place-items:center;
+    width:25px;
+    height:25px;
+    flex:0 0 25px;
+    border-radius:50%;
+    color:var(--cyan);
+    border:1px solid var(--border);
+    transition:.25s ease;
+}
+
+.faq-item[open] summary span{
+    transform:rotate(45deg);
+    color:var(--purple);
+}
+
+.faq-item p{
+    padding:0 18px 18px;
+    margin:0;
+    color:var(--muted);
+}
+
+
+/* SUMMARY */
+
+.summary-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:14px;
+    margin-top:22px;
+}
+
+.summary-card{
+    padding:20px;
+    border:1px solid var(--border);
+    border-radius:14px;
+    background:rgba(255,255,255,.025);
+    transition:.25s ease;
+}
+
+.summary-card:hover{
+    transform:translateY(-4px);
+    border-color:var(--purple);
+    box-shadow:0 12px 28px rgba(155,108,255,.09);
+}
+
+.summary-card span{
+    display:block;
+    margin-bottom:10px;
+    color:var(--cyan);
+    font-size:.8rem;
+    font-weight:900;
+}
+
+.summary-card strong{
+    display:block;
+    color:var(--text);
+    margin-bottom:7px;
+}
+
+.summary-card p{
+    margin:0;
+    font-size:.9rem;
+}
+
+
+/* SIDEBAR */
+
+.fact-list{
+    display:grid;
+    gap:13px;
+}
+
+.fact-item{
+    display:flex;
+    align-items:flex-start;
+    justify-content:space-between;
+    gap:12px;
+    padding-bottom:12px;
+    border-bottom:1px solid var(--border);
+}
+
+.fact-item:last-child{
+    padding-bottom:0;
+    border-bottom:0;
+}
+
+.fact-item span{
+    color:var(--muted);
+    font-size:.83rem;
+}
+
+.fact-item strong{
+    max-width:140px;
+    color:var(--text);
+    font-size:.82rem;
+    text-align:right;
+}
+
+.sidebar-highlight{
+    position:relative;
+    overflow:hidden;
+}
+
+.sidebar-highlight > *{
+    position:relative;
+    z-index:1;
+}
+
+.sidebar-highlight p{
+    color:var(--muted);
+    font-size:.88rem;
+}
+
+.mini-orb{
+    position:absolute;
+    width:140px;
+    height:140px;
+    top:-70px;
+    right:-60px;
+    border-radius:50%;
+    background:rgba(155,108,255,.18);
+    filter:blur(30px);
+}
+
+.sidebar-button{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-top:15px;
+    padding:11px 13px;
+    border:1px solid var(--border);
+    border-radius:10px;
+    color:var(--cyan);
+    font-weight:800;
+    font-size:.88rem;
+    transition:.25s ease;
+}
+
+.sidebar-button:hover{
+    color:#071018;
+    background:var(--cyan);
+    transform:translateY(-2px);
+}
+
+
+/* FOOTER */
+
+.site-footer{
+    margin-top:55px;
+    border-top:1px solid var(--border);
+    background:
+    radial-gradient(circle at 20% 0%,rgba(53,229,255,.06),transparent 28%),
+    #050912;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.7fr 1fr 1fr 1fr;
+    gap:35px;
+    padding:50px 0 38px;
+}
+
+.footer-brand p{
+    max-width:360px;
+    margin-top:15px;
+    color:var(--muted);
+    font-size:.9rem;
+}
+
+.footer-column{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:8px;
+}
+
+.footer-column h3{
+    margin-bottom:8px;
+    color:var(--text);
+    font-size:1rem;
+}
+
+.footer-column a{
+    color:var(--muted);
+    font-size:.88rem;
+    transition:.25s ease;
+}
+
+.footer-column a:hover{
+    padding-left:5px;
+    color:var(--cyan);
+}
+
+.footer-bottom{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    padding:18px 0;
+    border-top:1px solid var(--border);
+    color:var(--muted);
+    font-size:.82rem;
+}
+
+.footer-bottom a{
+    color:var(--cyan);
+    transition:.25s ease;
+}
+
+.footer-bottom a:hover{
+    color:var(--purple);
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .footer-grid{
+        grid-template-columns:1.5fr 1fr 1fr;
+    }
+
+    .footer-column:last-child{
+        display:none;
+    }
+
+}
+
+@media(max-width:650px){
+
+    .summary-grid{
+        grid-template-columns:1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+        gap:28px;
+        padding:38px 0 28px;
+    }
+
+    .footer-brand{
+        grid-column:1 / -1;
+    }
+
+    .footer-bottom{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:8px;
+    }
+
+}
+
+@media(max-width:450px){
+
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+    .footer-column:last-child{
+        display:flex;
+    }
+
+    .conclusion-panel{
+        padding:22px;
+    }
+
+}
+
+</style>
+
+
+</body>
+</html>
